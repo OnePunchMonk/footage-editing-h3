@@ -22,6 +22,12 @@ The goal is to reduce the busywork between collecting footage and finding a stor
 
 *Conceptual flow: local footage ingestion → parallel H3 rough-cut suggestions and H3 Image visual references → human review and editing → save/export. Only local manifest generation is implemented today.*
 
+## Architecture
+
+![Architecture showing the implemented local manifest and proposed editing workflow](assets/architecture.svg)
+
+The solid path is implemented; the dashed paths are a proposed workflow. [Edit the diagram in Excalidraw](docs/architecture.excalidraw).
+
 ## A possible workflow
 
 1. **Bring in footage.** Create a local project from a folder of clips and surface details such as duration, dimensions, and capture time.
